@@ -1,0 +1,8 @@
+{
+  "name": "ReceiptVault",
+  "short_name": "ReceiptVault",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c7be5"
+}
