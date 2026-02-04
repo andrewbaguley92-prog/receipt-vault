@@ -14,7 +14,12 @@
   <input id="total" type="number" placeholder="Total (CAD)" /><br><br>
   <textarea id="notes" placeholder="Notes"></textarea><br><br>
 
+  <input type="file" id="receiptImage" accept="image/*" capture="environment">
+<br><br>
+
   <button onclick="saveReceipt()">Save Receipt</button>
+
+  <img id="preview" style="max-width:100%; display:none;" />
 
   <h3>Saved Receipts</h3>
   <ul id="list"></ul>
